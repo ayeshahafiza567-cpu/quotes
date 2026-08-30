@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f3f3;
+}
+
+.quotes-container {
+  padding: 30px;
+}
+
+.quotes-container h1 {
+  text-align: center;
+}
+
+.quotes-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.quote-card {
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.quote-card p {
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.quote-card h3 {
+  color: #7655c9;
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .quotes-list {
+    grid-template-columns: 1fr;
+  }
+}
